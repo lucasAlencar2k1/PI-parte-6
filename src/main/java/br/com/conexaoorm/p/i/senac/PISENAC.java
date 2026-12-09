@@ -68,6 +68,7 @@ public class PISENAC {
         verificar(false, teste);
     }
 
+    // Repositório em memória, utilizado exclusivamente pelos testes do main.
     private static class RepositorioTeste implements ProdutoRepositorio, FornecedorRepositorio, UsuarioRepositorio {
         private final List<Produto> produtos = new ArrayList<>();
         private final List<Fornecedor> fornecedores = new ArrayList<>();

@@ -1,4 +1,3 @@
-
 package br.com.conexaoorm.p.i.tabelas;
 
 import jakarta.persistence.EntityManager;
@@ -13,7 +12,6 @@ public class JPAutil {
     public static synchronized EntityManager getEntityManager() {
         if (fabrica == null || !fabrica.isOpen()) {
             String senha = System.getenv("MSS_DB_PASSWORD");
-
             fabrica = Persistence.createEntityManagerFactory(PERSISTENCE_UNIT,
                     Map.of("jakarta.persistence.jdbc.password", senha == null ? "" : senha));
         }

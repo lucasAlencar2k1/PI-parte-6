@@ -26,6 +26,9 @@ public class TelaDeCadastroProduto extends javax.swing.JFrame {
 
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TelaDeCadastroProduto.class.getName());
 
+    /**
+     * Creates new form TelaDeCadastroProduto
+     */
     public TelaDeCadastroProduto() {
 
         initComponents();
