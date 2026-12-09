@@ -50,7 +50,7 @@ As regras de cadastro e autenticação foram separadas em `servicos`; as telas S
 
 - Abra o projeto Maven no NetBeans com JDK 21.
 - Use o banco `mss` já existente ou importe o SQL original, caso ainda não exista. O script original apaga e recria tabelas; não o execute sobre dados que deseja preservar.
-- Defina a variável de ambiente `MSS_DB_PASSWORD` com a senha local do MySQL (usuário `root`) e reabra o NetBeans. Não publique senhas reais no GitHub.
+- Defina a variável de ambiente `MSS_DB_PASSWORD` com a senha local do MySQL (usuário `root`) e reabra o NetBeans.
 - Execute o projeto para abrir a tela de login. Para executar os testes sem acessar o banco, abra `PISENAC.java` e escolha Executar arquivo (Shift+F6).
 - No cadastro de produto, informe a data no formato AAAA-MM-DD.
 
@@ -58,5 +58,3 @@ As regras de cadastro e autenticação foram separadas em `servicos`; as telas S
 ## Etapa 7
 
 Foram adicionados testes JUnit 5 para o cadastro de produtos, usando um repositório em memória. Os testes verificam o cadastro válido, o nome vazio e a falta da data de cadastro.
-
-Para executar, abra o projeto no NetBeans, clique com o botão direito no nome do projeto e selecione Test (Testar). Os testes não precisam do MySQL. Na primeira execução, o Maven pode precisar de internet para baixar o JUnit.
